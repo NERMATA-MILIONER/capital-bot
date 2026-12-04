@@ -1,0 +1,5 @@
+cd capital-bot
+git init && git add . && git commit -m "initial"
+git branch -M main
+git remote add origin https://github.com/<ваш-логин>/capital-bot.git
+git push -u origin main
